@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About me</title>
+  <style>
+    :root { --bg: #1493bd; --text: #222; --accent: #2457d6; }
+
+    body {
+      margin: 0 auto;
+      max-width: 40rem;
+      padding: 2rem 1rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, sans-serif;
+      line-height: 1.6;
+    }
+    h1, h2 { line-height: 1.2; }
+    a { color: var(--accent); }
+
+    .projects { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+    .card { border: 2px solid var(--accent); border-radius: 8px; padding: 0 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Your Name</h1>
+    <p>Coming soon.</p>
+  </header>
+
+  <main>
+    <h2>About me</h2>
+    <p>Coming soon.</p>
+
+    <h2>Projects</h2>
+    <div class="projects">
+      <article class="card">
+        <h3>This website</h3>
+        <p>Built by me :).</p>
+      </article>
+      <article class="card">
+        <h3>ESP32 experiment</h3>
+        <p>Coming soon.</p>
+      </article>
+    </div>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:you@example.com">you@example.com</a></p>
+  </main>
+</body>
+</html>
